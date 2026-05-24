@@ -42,7 +42,7 @@ def girar_roleta():
     limpar()
 
     print('Resultado:\n')
-    print(f'({r1}) ({r2}) ({r3})')
+    print(f'{r1} {r2} {r3}')
 
     if r1 == r2 == r3:
 
@@ -67,7 +67,7 @@ def girar_roleta():
         saldo -= 10
 
     elif r1 == r2 or r1 == r3 or r2 == r3:
-        print('\n+ R$ 2,50')
+        print('\n+ R$ 5,00')
         saldo += 5
 
     else:
