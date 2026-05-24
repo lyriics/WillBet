@@ -25,7 +25,7 @@ def limpar():
 def girar_roleta():
     global saldo
 
-    roleta = ['🪙', '7️⃣', '🃏', '♦️', '🎲', '🎭', '🎱', '🚫']
+    roleta = ['🐍', '\033[1;31m7\033[0m', '🃏', '💎', '🎲', '🎭', '🎱', '🚫']
 
     for _ in range(10):
         limpar()
@@ -35,14 +35,14 @@ def girar_roleta():
         r3 = random.choice(roleta)
 
         print('Girando a roleta...\n')
-        print(f'({r1}) ({r2}) ({r3})')
+        print(f"[ {r1} ] [ {r2} ] [ {r3} ]\n")
 
         time.sleep(0.2)
 
     limpar()
 
     print('Resultado:\n')
-    print(f'{r1} {r2} {r3}')
+    print(f'({r1}) ({r2}) ({r3})')
 
     if r1 == r2 == r3:
 
